@@ -36,7 +36,7 @@ class Transaction(models.Model):
 
     category = models.ForeignKey(
         Category,
-        on_delete=models.CASCADE
+        on_delete=models.PROTECT
     )
 
     amount = models.DecimalField(
