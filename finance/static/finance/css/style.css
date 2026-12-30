@@ -1,0 +1,92 @@
+/* General styling */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f8f5f2;
+    color: #333333;
+}
+
+
+/* Navigation bar */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: white;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #6c4a7c;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #444444;
+    margin-left: 25px;
+}
+
+
+/* Hero section */
+
+.hero {
+    padding: 100px 8%;
+    background-color: #eee5f2;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    color: #6c4a7c;
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+button {
+    background-color: #6c4a7c;
+    color: white;
+    border: none;
+    padding: 14px 28px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+
+/* Features section */
+
+.features {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.feature-container {
+    display: flex;
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.feature-card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    flex: 1;
+}
+
+.feature-card h3 {
+    color: #6c4a7c;
+}
